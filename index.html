@@ -3,22 +3,101 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hastkala Resources</title>
+  <title>हस्तKala — AI-Assisted Product Digitization for Artisans</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <main class="container">
-    <h1 class="heading">Hastkala Resources</h1>
-    <div class="button-group">
-      <button id="downloadBtn" class="btn btn-primary" type="button">
-        Download the App and Try
-      </button>
-      <button id="demoBtn" class="btn btn-secondary" type="button">
-        Watch the Demo Video
-      </button>
-    </div>
-    <p id="statusMsg" class="status-msg" aria-live="polite"></p>
+  <main class="poster-shell">
+    <header class="poster-header">
+      <div class="convention-tag">AAVISHKAR RESEARCH CONVENTION · UG</div>
+      <h1 class="brand-title">
+        <span class="brand-hindi">हस्त</span><span class="brand-english">Kala</span>
+      </h1>
+      <p class="brand-subtitle">
+        AI-Assisted Product Digitization and Market Enablement for Artisans
+      </p>
+    </header>
+
+    <section class="poster-card" aria-label="HastKala Quick Actions">
+      <div class="section-pill">EXPLORE HASTKALA</div>
+      <p class="card-description">
+        An AI-powered, voice-first multilingual platform helping artisans digitize handmade
+        products, enhance marketplace listings, and connect with B2C &amp; B2B buyers.
+      </p>
+
+      <div class="button-group">
+        <button id="downloadBtn" class="btn btn-primary" type="button">
+          <span class="btn-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3v12" />
+              <path d="m7 10 5 5 5-5" />
+              <path d="M5 20h14" />
+            </svg>
+          </span>
+          <span class="btn-text">
+            <span class="btn-title">Install the App &amp; Try</span>
+            <span class="btn-meta">Download Android APK (app-release.apk)</span>
+          </span>
+        </button>
+
+        <button id="demoBtn" class="btn btn-accent" type="button">
+          <span class="btn-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46A2.75 2.75 0 0 0 2.42 7.2 28.7 28.7 0 0 0 2 12a28.7 28.7 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.7 28.7 0 0 0 22 12a28.7 28.7 0 0 0-.42-4.81ZM10 15.2V8.8L15.6 12 10 15.2Z" />
+            </svg>
+          </span>
+          <span class="btn-text">
+            <span class="btn-title">Watch Demo Video on YouTube</span>
+            <span class="btn-meta">See the working prototype in action</span>
+          </span>
+        </button>
+
+        <button id="posterBtn" class="btn btn-outline" type="button">
+          <span class="btn-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+              <path d="M14 2v6h6" />
+              <path d="M8 13h8" />
+              <path d="M8 17h6" />
+            </svg>
+          </span>
+          <span class="btn-text">
+            <span class="btn-title">View Our Avishkar Poster</span>
+            <span class="btn-meta">Open full research convention poster (PDF)</span>
+          </span>
+        </button>
+      </div>
+
+      <p id="statusMsg" class="status-msg" aria-live="polite"></p>
+    </section>
+
+    <footer class="poster-highlights" aria-label="Key Highlights">
+      <div class="highlight-chip">Voice-First Multilingual</div>
+      <div class="highlight-chip">AI Image Studio</div>
+      <div class="highlight-chip">B2C &amp; B2B Buyer Matching</div>
+    </footer>
   </main>
+
+  <!-- APK Download Confirmation Popup -->
+  <div id="downloadModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <div class="section-pill modal-pill">APP DOWNLOAD</div>
+      <h2 id="modalTitle" class="modal-title">Download HastKala App?</h2>
+      <p class="modal-body">
+        Are you sure you want to download <strong>app-release.apk</strong> (~115 MB) to install and try HastKala on your Android device?
+      </p>
+      <div class="modal-actions">
+        <button id="cancelDownloadBtn" class="modal-btn modal-btn-cancel" type="button">Cancel</button>
+        <button id="confirmDownloadBtn" class="modal-btn modal-btn-confirm" type="button">Okay, Download</button>
+      </div>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>
