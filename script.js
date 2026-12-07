@@ -1,4 +1,4 @@
-const APK_PATH = "app-release.apk";
+const APK_PATH = "https://github.com/ananddangii20/hatskala-sources/releases/download/v1.0.0/app-release.apk";
 const DEMO_VIDEO_URL = "https://youtu.be/lKzBXL-3XVs?si=KzMABI_b1LH4WUn0";
 const POSTER_PDF_PATH = "Avishkar Poster (2).pdf";
 
